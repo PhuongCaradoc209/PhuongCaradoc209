@@ -19,30 +19,9 @@
 ## ☕ About Me
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/PhuongCaradoc209/PhuongCaradoc209/main/assets/banner.gif" width="100%" alt="Late night coding" />
+  <img src="assets/about.svg" width="49%" alt="const dongPhuong = { role: 'Frontend Developer', ... }" />
+  <img src="https://raw.githubusercontent.com/PhuongCaradoc209/PhuongCaradoc209/main/assets/banner.gif" width="49%" alt="Late night coding" />
 </p>
-
-```js
-const dongPhuong = {
-  role: "Frontend Developer",
-  location: "Ho Chi Minh City, Vietnam",
-  experience: "1+ year @ Korean IT outsourcing company",
-
-  builtAtWork: [
-    "Canvas page builder with undo/redo",
-    "E-commerce order console",
-    "Multi-tenant procurement SaaS",
-    "Multi-site CMS",
-  ],
-
-  education: "CS @ International University (VNU-HCM), 2027",
-  learning: ["NestJS", "PostgreSQL"],
-  dailyTools: ["Claude Code", "Figma", "Git"],
-
-  offline: ["morning gym", "coding in cafés"],
-  openTo: "Junior Frontend roles in 2027",
-};
-```
 
 ## 🕹️ Featured Project
 
