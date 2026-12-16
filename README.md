@@ -61,12 +61,12 @@ My personal site, with case studies of my work projects explained through diagra
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=PhuongCaradoc209&show_icons=true&count_private=true&hide_rank=true&hide=issues&custom_title=GitHub%20Stats&card_width=420&bg_color=0D0D0D&title_color=E8954A&text_color=F2E3C6&icon_color=E8954A&border_color=3A2A1A" alt="GitHub stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=PhuongCaradoc209&show_icons=true&count_private=true&hide_rank=true&hide=issues&custom_title=GitHub%20Stats&card_width=420&line_height=24&bg_color=0D0D0D&title_color=E8954A&text_color=F2E3C6&icon_color=E8954A&border_color=3A2A1A" alt="GitHub stats" />
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PhuongCaradoc209&layout=compact&langs_count=6&card_width=420&bg_color=0D0D0D&title_color=E8954A&text_color=F2E3C6&icon_color=E8954A&border_color=3A2A1A" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/PhuongCaradoc209/PhuongCaradoc209/output/github-snake.svg" width="100%" alt="Snake eating my contribution graph" />
+  <img src="https://raw.githubusercontent.com/PhuongCaradoc209/PhuongCaradoc209/output/github-snake.svg?v=2" width="100%" alt="Snake eating my contribution graph" />
 </p>
 
 <p align="center">
