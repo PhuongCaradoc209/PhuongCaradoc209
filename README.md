@@ -1,6 +1,6 @@
 <!-- Header: capsule-render -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=200&section=header&text=Nguyen%20Bach%20Dong%20Phuong&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Frontend%20Developer%20%C2%B7%20React%20%C2%B7%20Next.js%20%C2%B7%20TypeScript&descSize=18&descAlignY=58" width="100%" alt="Header" />
+  <img src="[https://capsule-render.vercel.app/api?type=venom&color=0:0B1020,45:1E3A8A,100:22D3EE&height=260&section=header&text=Dong%20Phuong&fontSize=78&fontColor=ffffff&fontAlignY=40&animation=twinkling&stroke=22D3EE&strokeWidth=1&desc=Frontend%20Developer%20%E2%80%94%20canvas%20editors%2C%20dashboards%20%26%20WebGL&descSize=19&descAlignY=63&descAlign=50](https://capsule-render.vercel.app/api?type=slice&color=0:0B1020,100:2563EB&height=230&section=header&text=Dong%20Phuong&fontSize=64&fontColor=ffffff&rotate=-6&fontAlign=32&fontAlignY=38&desc=Frontend%20Developer&descSize=20&descAlign=30&descAlignY=58&animation=fadeIn)" width="100%" alt="Header" />
 </p>
 
 <!-- Typing line: readme-typing-svg -->
@@ -55,15 +55,7 @@ First-person navigation with physics, 3D annotations and scenes loaded from Fire
   </a>
 </p>
 
-<!-- github-readme-streak-stats + github-readme-activity-graph -->
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=PhuongCaradoc209&theme=transparent&hide_border=true&ring=2563EB&fire=2563EB&currStreakLabel=2563EB" alt="GitHub streak" />
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PhuongCaradoc209&bg_color=00000000&color=64748B&line=2563EB&point=0F172A&area=true&area_color=2563EB&hide_border=true" alt="Activity graph" width="100%" />
-</p>
-
 <!-- Footer: capsule-render -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=110&section=footer" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:22D3EE,55:1E3A8A,100:0B1020&height=120&section=footer" width="100%" alt="Footer" />
 </p>
