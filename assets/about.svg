@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+<rect x="0.5" y="0.5" width="639" height="359" rx="10" fill="#0D0D0D" stroke="#3A2A1A"/>
+<circle cx="24" cy="22" r="5" fill="#D9734E"/><circle cx="42" cy="22" r="5" fill="#E8954A"/><circle cx="60" cy="22" r="5" fill="#9C8B70"/>
+<text x="616" y="26" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" fill="#5C4E3A">about-me.js</text>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,'Liberation Mono',monospace" font-size="17" xml:space="preserve">
+<text xml:space="preserve" style="white-space:pre" x="28" y="58.0"><tspan fill="#D9734E">const </tspan><tspan fill="#F2E3C6">dongPhuong</tspan><tspan fill="#9C8B70"> = {</tspan></text>
+<text xml:space="preserve" style="white-space:pre" x="28" y="82.5"><tspan fill="#F2E3C6">  role</tspan><tspan fill="#9C8B70">: </tspan><tspan fill="#E8954A">&quot;Frontend Developer&quot;</tspan><tspan fill="#9C8B70">,</tspan></text>
+<text xml:space="preserve" style="white-space:pre" x="28" y="107.0"><tspan fill="#F2E3C6">  base</tspan><tspan fill="#9C8B70">: </tspan><tspan fill="#E8954A">&quot;Ho Chi Minh City, VN&quot;</tspan><tspan fill="#9C8B70">,</tspan></text>
+<text xml:space="preserve" style="white-space:pre" x="28" y="131.5"><tspan fill="#F2E3C6">  exp</tspan><tspan fill="#9C8B70">: </tspan><tspan fill="#E8954A">&quot;1+ yr @ Korean outsourcing co.&quot;</tspan><tspan fill="#9C8B70">,</tspan></text>
+<text xml:space="preserve" style="white-space:pre" x="28" y="156.0"><tspan fill="#F2E3C6">  built</tspan><tspan fill="#9C8B70">: [</tspan><tspan fill="#E8954A">&quot;Canvas editor&quot;</tspan><tspan fill="#9C8B70">, </tspan><tspan fill="#E8954A">&quot;E-commerce console&quot;</tspan><tspan fill="#9C8B70">,</tspan></text>
+<text xml:space="preserve" style="white-space:pre" x="28" y="180.5"><tspan fill="#9C8B70">          </tspan><tspan fill="#E8954A">&quot;Multi-tenant SaaS&quot;</tspan><tspan fill="#9C8B70">, </tspan><tspan fill="#E8954A">&quot;Multi-site CMS&quot;</tspan><tspan fill="#9C8B70">],</tspan></text>
+<text xml:space="preserve" style="white-space:pre" x="28" y="205.0"><tspan fill="#F2E3C6">  stack</tspan><tspan fill="#9C8B70">: [</tspan><tspan fill="#E8954A">&quot;React&quot;</tspan><tspan fill="#9C8B70">, </tspan><tspan fill="#E8954A">&quot;Next.js&quot;</tspan><tspan fill="#9C8B70">, </tspan><tspan fill="#E8954A">&quot;TypeScript&quot;</tspan><tspan fill="#9C8B70">],</tspan></text>
+<text xml:space="preserve" style="white-space:pre" x="28" y="229.5"><tspan fill="#F2E3C6">  learning</tspan><tspan fill="#9C8B70">: [</tspan><tspan fill="#E8954A">&quot;NestJS&quot;</tspan><tspan fill="#9C8B70">, </tspan><tspan fill="#E8954A">&quot;PostgreSQL&quot;</tspan><tspan fill="#9C8B70">],</tspan></text>
+<text xml:space="preserve" style="white-space:pre" x="28" y="254.0"><tspan fill="#F2E3C6">  edu</tspan><tspan fill="#9C8B70">: </tspan><tspan fill="#E8954A">&quot;CS @ HCMIU, class of 2027&quot;</tspan><tspan fill="#9C8B70">,</tspan></text>
+<text xml:space="preserve" style="white-space:pre" x="28" y="278.5"><tspan fill="#F2E3C6">  offline</tspan><tspan fill="#9C8B70">: [</tspan><tspan fill="#E8954A">&quot;morning gym&quot;</tspan><tspan fill="#9C8B70">, </tspan><tspan fill="#E8954A">&quot;coding in cafés&quot;</tspan><tspan fill="#9C8B70">],</tspan></text>
+<text xml:space="preserve" style="white-space:pre" x="28" y="303.0"><tspan fill="#F2E3C6">  openTo</tspan><tspan fill="#9C8B70">: </tspan><tspan fill="#E8954A">&quot;Junior Frontend roles&quot;</tspan><tspan fill="#9C8B70">,</tspan></text>
+<text xml:space="preserve" style="white-space:pre" x="28" y="327.5"><tspan fill="#9C8B70">};</tspan></text>
+</g></svg>
