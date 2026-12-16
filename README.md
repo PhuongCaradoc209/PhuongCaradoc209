@@ -23,10 +23,22 @@
   <img src="https://raw.githubusercontent.com/PhuongCaradoc209/PhuongCaradoc209/main/assets/banner.gif" width="49%" alt="Late night coding" />
 </p>
 
-## 🕹️ Featured Project
+## 🕹️ Featured Projects
 
-**[Vietnam Virtual](https://github.com/PhuongCaradoc209/thesis-project)** · WebGL heritage tour, my graduation thesis (solo)
-First-person navigation with physics, 3D annotations and scenes loaded from Firestore. **[Live demo →](https://vietheritage3d.vercel.app/)**
+### 🏯 [Vietnam Virtual](https://github.com/PhuongCaradoc209/thesis-project) · [Live demo →](https://vietheritage3d.vercel.app/)
+WebGL heritage tour built solo for my graduation thesis: first-person navigation with physics, 3D annotations and scenes loaded from Firestore.
+
+<img src="https://img.shields.io/badge/React_19-1A1410?style=flat-square&logo=react&logoColor=E8954A" /> <img src="https://img.shields.io/badge/TypeScript-1A1410?style=flat-square&logo=typescript&logoColor=E8954A" /> <img src="https://img.shields.io/badge/Three.js-1A1410?style=flat-square&logo=threedotjs&logoColor=E8954A" /> <img src="https://img.shields.io/badge/Rapier-1A1410?style=flat-square" /> <img src="https://img.shields.io/badge/Zustand-1A1410?style=flat-square" /> <img src="https://img.shields.io/badge/Firebase-1A1410?style=flat-square&logo=firebase&logoColor=E8954A" />
+
+### 🎧 [MusicWeb](https://github.com/PhuongCaradoc209/MusicWeb)
+Full-stack music app with a React frontend on a Spring Boot API: play and manage music, search songs and artists, sign-in and profiles, and shareable playlists.
+
+<img src="https://img.shields.io/badge/React-1A1410?style=flat-square&logo=react&logoColor=E8954A" /> <img src="https://img.shields.io/badge/Redux-1A1410?style=flat-square&logo=redux&logoColor=E8954A" /> <img src="https://img.shields.io/badge/Tailwind_CSS-1A1410?style=flat-square&logo=tailwindcss&logoColor=E8954A" /> <img src="https://img.shields.io/badge/Spring_Boot-1A1410?style=flat-square&logo=springboot&logoColor=E8954A" /> <img src="https://img.shields.io/badge/MySQL-1A1410?style=flat-square&logo=mysql&logoColor=E8954A" /> <img src="https://img.shields.io/badge/Redis-1A1410?style=flat-square&logo=redis&logoColor=E8954A" /> <img src="https://img.shields.io/badge/Docker-1A1410?style=flat-square&logo=docker&logoColor=E8954A" />
+
+### 🗂️ [Portfolio](https://dongphuong.vercel.app/)
+My personal site, with case studies of my work projects explained through diagrams, since the client code itself is under NDA.
+
+<img src="https://img.shields.io/badge/Visit_site-1A1410?style=flat-square&logo=vercel&logoColor=E8954A" />
 
 ## 🛠️ Tech Stack
 
@@ -49,11 +61,12 @@ First-person navigation with physics, 3D annotations and scenes loaded from Fire
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=PhuongCaradoc209&show_icons=true&count_private=true&bg_color=0D0D0D&title_color=E8954A&text_color=F2E3C6&icon_color=E8954A&border_color=3A2A1A" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PhuongCaradoc209&layout=compact&bg_color=0D0D0D&title_color=E8954A&text_color=F2E3C6&border_color=3A2A1A" alt="Top languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=PhuongCaradoc209&show_icons=true&count_private=true&hide_rank=true&hide=issues&custom_title=GitHub%20Stats&card_width=420&bg_color=0D0D0D&title_color=E8954A&text_color=F2E3C6&icon_color=E8954A&border_color=3A2A1A" alt="GitHub stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PhuongCaradoc209&layout=compact&langs_count=6&card_width=420&bg_color=0D0D0D&title_color=E8954A&text_color=F2E3C6&icon_color=E8954A&border_color=3A2A1A" alt="Top languages" />
 </p>
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=PhuongCaradoc209&background=0D0D0D&border=3A2A1A&stroke=3A2A1A&ring=E8954A&fire=E8954A&currStreakNum=F2E3C6&sideNums=F2E3C6&currStreakLabel=E8954A&sideLabels=E8954A&dates=9C8B70" alt="GitHub streak" />
+  <img src="https://raw.githubusercontent.com/PhuongCaradoc209/PhuongCaradoc209/output/github-snake.svg" width="100%" alt="Snake eating my contribution graph" />
 </p>
 
 <p align="center">
